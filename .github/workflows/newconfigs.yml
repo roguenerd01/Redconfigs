@@ -2,7 +2,7 @@ name: Combine V2Ray Configs from Telegram
 
 on:
   schedule:
-    - cron: '7/20 * * * *'
+    - cron: '7/21 * * * *'
   workflow_dispatch:
 
 jobs:
